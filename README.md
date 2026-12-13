@@ -24,9 +24,9 @@
 
 ## The Idea
 
-Most compact macropads are either utilitarian black boxes or overly complex desk ornaments. **OPENPAD** is a personal hardware project built to bring an open-source macropad from an initial sketch to a tactile, everyday desk instrument—combining restrained monochrome surfaces, exposed geometric rhythm, and a small pixel-art display that gives the device character.
+**OPENPAD** is a personal hardware project built to bring an open-source macropad from an initial sketch to a tactile, everyday desk instrument—combining restrained monochrome surfaces, exposed geometric rhythm, and a small pixel-art display that gives the device character.
 
-Rather than locking customization behind cloud accounts or proprietary drivers, OPENPAD V1 is designed around a straightforward wired USB workflow: mechanical switches, a rotary encoder, a linear slide potentiometer, and a 128 × 64 monochrome OLED working together with a planned local-first browser configurator.
+OPENPAD v1 is designed around a straightforward wired USB workflow: mechanical switches, a rotary encoder, a linear slide potentiometer, and a 128 × 64 monochrome OLED working together with a planned local-first browser configurator.
 
 ---
 
