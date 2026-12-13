@@ -132,4 +132,9 @@ The software stack is currently in the **planning and design phase**. The intend
 | **Firmware (USB HID / OLED / RGB)** | Planned — not yet implemented or tested |
 | **Browser Configurator** | Planned — not yet implemented or tested |
 | **Physical Prototype Assembly** | Pending PCB and component bring-up |
+  
+---
 
+<div align="center">
+  <img src="assets/signRev2White.svg" alt="OPENPAD V1 build roadmap" width="300" />
+</div>
