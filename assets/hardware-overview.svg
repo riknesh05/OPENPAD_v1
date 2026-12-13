@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="OPENPAD V1 Planned Hardware Architecture">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#222227"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="918" height="438" rx="16" fill="#0B0B0D" stroke="#27272C" stroke-width="1.5"/>
+  <rect x="12" y="12" width="896" height="416" rx="12" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5">HARDWARE ARCHITECTURE // PLANNED V1 SPEC</text>
+  <rect x="698" y="24" width="190" height="26" rx="13" fill="#16161A" stroke="#2E2E35" stroke-width="1"/>
+  <circle cx="714" cy="37" r="3.5" fill="#E53935"/>
+  <text x="726" y="41" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">DESIGN &amp; PROTOTYPING</text>
+  <line x1="32" y1="60" x2="888" y2="60" stroke="#232329" stroke-width="1"/>
+
+  <!-- Connection Lines (Orthogonal PCB Traces) -->
+  <g stroke="#3F3F46" stroke-width="2" fill="none">
+    <!-- Left column to MCU -->
+    <path d="M 276 135 L 348 135 L 348 195 L 368 195"/>
+    <path d="M 276 235 L 368 235"/>
+    <path d="M 276 335 L 348 335 L 348 275 L 368 275"/>
+    <!-- Right column to MCU -->
+    <path d="M 644 135 L 572 135 L 572 195 L 552 195"/>
+    <path d="M 644 235 L 552 235"/>
+    <path d="M 644 335 L 572 335 L 572 275 L 552 275"/>
+    <!-- USB-C bottom trace -->
+    <path d="M 460 305 L 460 356" stroke="#E53935" stroke-width="2"/>
+  </g>
+
+  <!-- Trace Junction Nodes -->
+  <g fill="#E53935">
+    <circle cx="368" cy="195" r="3.5"/>
+    <circle cx="368" cy="235" r="3.5"/>
+    <circle cx="368" cy="275" r="3.5"/>
+    <circle cx="552" cy="195" r="3.5"/>
+    <circle cx="552" cy="235" r="3.5"/>
+    <circle cx="552" cy="275" r="3.5"/>
+    <circle cx="460" cy="305" r="3.5"/>
+  </g>
+
+  <!-- Center MCU Block -->
+  <g transform="translate(368, 155)">
+    <rect x="0" y="0" width="184" height="150" rx="12" fill="#141418" stroke="#E53935" stroke-width="1.8"/>
+    <rect x="8" y="8" width="168" height="24" rx="6" fill="#1E1E24"/>
+    <text x="92" y="24" text-anchor="middle" fill="#E53935" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">CONTROLLER</text>
+    <text x="92" y="64" text-anchor="middle" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="800">ESP32-S3 Mini</text>
+    <text x="92" y="86" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Main Compute &amp; USB HID</text>
+    <line x1="20" y1="102" x2="164" y2="102" stroke="#27272E" stroke-width="1"/>
+    <text x="92" y="122" text-anchor="middle" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">V1: Wired Only</text>
+    <text x="92" y="137" text-anchor="middle" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Firmware: In Planning</text>
+  </g>
+
+  <!-- Wired USB-C Pill -->
+  <g transform="translate(382, 356)">
+    <rect x="0" y="0" width="156" height="44" rx="8" fill="#16161B" stroke="#3F3F46" stroke-width="1.2"/>
+    <text x="78" y="20" text-anchor="middle" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">WIRED USB-C</text>
+    <text x="78" y="35" text-anchor="middle" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Power + HID + Config</text>
+  </g>
+
+  <!-- Left Column: Inputs -->
+  <!-- 1. 3x4 Switch Matrix -->
+  <g transform="translate(32, 95)">
+    <rect x="0" y="0" width="244" height="80" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.3"/>
+    <text x="16" y="24" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">3 × 4 KEY MATRIX</text>
+    <text x="16" y="44" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">12× Outemu Blue Switches</text>
+    <text x="16" y="62" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Clicky tactile mechanical input</text>
+  </g>
+
+  <!-- 2. Rotary Encoder -->
+  <g transform="translate(32, 195)">
+    <rect x="0" y="0" width="244" height="80" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.3"/>
+    <text x="16" y="24" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">ROTARY ENCODER</text>
+    <text x="16" y="44" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1× Stepped / Detent Dial</text>
+    <text x="16" y="62" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Scroll, zoom, or volume control</text>
+  </g>
+
+  <!-- 3. Slide Potentiometer -->
+  <g transform="translate(32, 295)">
+    <rect x="0" y="0" width="244" height="80" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.3"/>
+    <text x="16" y="24" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">SLIDE POTENTIOMETER</text>
+    <text x="16" y="44" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1× Linear Analog Fader</text>
+    <text x="16" y="62" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Continuous level / mixer input</text>
+  </g>
+
+  <!-- Right Column: Feedback & System -->
+  <!-- 4. Monochrome OLED -->
+  <g transform="translate(644, 95)">
+    <rect x="0" y="0" width="244" height="80" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.3"/>
+    <text x="16" y="24" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">0.96" MONOCHROME OLED</text>
+    <text x="16" y="44" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">128 × 64 Pixel Display</text>
+    <text x="16" y="62" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Profiles, status &amp; pixel sprites</text>
+  </g>
+
+  <!-- 5. Addressable RGB -->
+  <g transform="translate(644, 195)">
+    <rect x="0" y="0" width="244" height="80" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.3"/>
+    <text x="16" y="24" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">ADDRESSABLE RGB</text>
+    <text x="16" y="44" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">8× WS2812B LEDs</text>
+    <text x="16" y="62" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Per-profile lighting &amp; presets</text>
+  </g>
+
+  <!-- 6. Capacitive Touch -->
+  <g transform="translate(644, 295)">
+    <rect x="0" y="0" width="244" height="80" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.3"/>
+    <text x="16" y="24" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">CAPACITIVE TOUCH</text>
+    <text x="16" y="44" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1× System Control Pad</text>
+    <text x="16" y="62" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Mode / profile / wake trigger</text>
+  </g>
+</svg>
+

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="12 Mechanical Keys icon">
+  <rect x="1" y="1" width="62" height="62" rx="12" fill="#111114" stroke="#2B2B30" stroke-width="1.5"/>
+  <rect x="13" y="11" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="27" y="11" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="41" y="11" width="10" height="8" rx="1.5" fill="#E53935"/>
+  <rect x="13" y="22" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="27" y="22" width="10" height="8" rx="1.5" fill="#52525B"/>
+  <rect x="41" y="22" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="13" y="33" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="27" y="33" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="41" y="33" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="13" y="44" width="10" height="8" rx="1.5" fill="#52525B"/>
+  <rect x="27" y="44" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+  <rect x="41" y="44" width="10" height="8" rx="1.5" fill="#F4F4F5"/>
+</svg>
+

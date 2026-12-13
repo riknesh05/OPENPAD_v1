@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="OPENPAD 3MF CAD Parts Inventory">
+  <rect x="1" y="1" width="918" height="388" rx="16" fill="#0B0B0D" stroke="#27272C" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5">3D CAD PARTS BOARD // VERIFIED .3MF FILES</text>
+  <text x="32" y="62" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Dimensions extracted directly from workspace 3MF meshes (millimeters)</text>
+  <line x1="32" y1="78" x2="888" y2="78" stroke="#232329" stroke-width="1"/>
+
+  <!-- Card 1: Enclosure GRAY -->
+  <g transform="translate(32, 98)">
+    <rect x="0" y="0" width="272" height="124" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.2"/>
+    <rect x="16" y="16" width="12" height="12" rx="2" fill="#71717A"/>
+    <text x="36" y="26" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">enclosur GRAY.3mf</text>
+    <text x="16" y="52" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Main Enclosure Body (1 obj)</text>
+    <text x="16" y="74" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">73.10 × 121.72 × 25.09 mm</text>
+    <text x="16" y="96" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">13,320 triangles · 6,626 verts</text>
+  </g>
+
+  <!-- Card 2: Enclosure BLACK -->
+  <g transform="translate(324, 98)">
+    <rect x="0" y="0" width="272" height="124" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.2"/>
+    <rect x="16" y="16" width="12" height="12" rx="2" fill="#18181B" stroke="#71717A" stroke-width="1"/>
+    <text x="36" y="26" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">Enclosure BLACK.3mf</text>
+    <text x="16" y="52" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Bottom Cover (1 obj)</text>
+    <text x="16" y="74" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">73.10 × 120.00 × 5.00 mm</text>
+    <text x="16" y="96" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">8,852 triangles · 4,420 verts</text>
+  </g>
+
+  <!-- Card 3: Enclosure Knobcase RED -->
+  <g transform="translate(616, 98)">
+    <rect x="0" y="0" width="272" height="124" rx="10" fill="#131317" stroke="#E53935" stroke-width="1.2"/>
+    <rect x="16" y="16" width="12" height="12" rx="2" fill="#E53935"/>
+    <text x="36" y="26" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">Enclosure Knobcase RED.3mf</text>
+    <text x="16" y="52" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Top Ring + Rotary Cover (2 obj)</text>
+    <text x="16" y="74" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Ring: 121.14 × 73.10 × 8.00 mm</text>
+    <text x="16" y="96" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">25,650 triangles total</text>
+  </g>
+
+  <!-- Card 4: KEYCAPSET SIMPLE BLACK -->
+  <g transform="translate(32, 240)">
+    <rect x="0" y="0" width="416" height="120" rx="10" fill="#131317" stroke="#2E2E35" stroke-width="1.2"/>
+    <rect x="16" y="16" width="12" height="12" rx="2" fill="#27272A" stroke="#A1A1AA" stroke-width="1"/>
+    <text x="36" y="26" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">KEYCAPSET SIMPLE BLACK.3mf</text>
+    <text x="16" y="52" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">12× Mechanical Keycaps (3×4) + 1× Rotary Knob</text>
+    <text x="16" y="74" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Keycap: 18.10 × 18.10 × 9.35 mm · Knob: 15.00 × 15.30 × 18.24 mm</text>
+    <text x="16" y="96" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">13 objects · 39,646 triangles total</text>
+  </g>
+
+  <!-- Card 5: KEYCAPSET SIMPLE RED -->
+  <g transform="translate(472, 240)">
+    <rect x="0" y="0" width="416" height="120" rx="10" fill="#131317" stroke="#E53935" stroke-width="1.2"/>
+    <rect x="16" y="16" width="12" height="12" rx="2" fill="#E53935"/>
+    <text x="36" y="26" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">KEYCAPSET SIMPLE RED.3mf</text>
+    <text x="16" y="52" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">4× Accent Keycaps + 1× Accent Rotary Knob</text>
+    <text x="16" y="74" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Keycap: 18.10 × 18.10 × 9.35 mm · Knob: 15.00 × 15.30 × 18.24 mm</text>
+    <text x="16" y="96" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">5 objects · 15,742 triangles total</text>
+  </g>
+</svg>
+

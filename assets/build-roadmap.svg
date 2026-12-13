@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="OPENPAD Build Roadmap">
+  <rect x="1" y="1" width="918" height="258" rx="16" fill="#0B0B0D" stroke="#27272C" stroke-width="1.5"/>
+
+  <text x="32" y="40" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5">BUILD ROADMAP // HONEST PROTOTYPE STATUS</text>
+  <line x1="32" y1="56" x2="888" y2="56" stroke="#232329" stroke-width="1"/>
+
+  <!-- Progress Spine -->
+  <line x1="130" y1="92" x2="790" y2="92" stroke="#2E2E35" stroke-width="3"/>
+  <line x1="130" y1="92" x2="230" y2="92" stroke="#E53935" stroke-width="3"/>
+
+  <!-- Phase 1: In Progress -->
+  <g transform="translate(32, 74)">
+    <circle cx="98" cy="18" r="10" fill="#E53935"/>
+    <circle cx="98" cy="18" r="4" fill="#FAFAFA"/>
+    <rect x="0" y="42" width="196" height="118" rx="10" fill="#151519" stroke="#E53935" stroke-width="1.5"/>
+    <text x="14" y="64" fill="#E53935" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">01 // IN PROGRESS</text>
+    <text x="14" y="84" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">3D CAD &amp; Spec</text>
+    <text x="14" y="106" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• 3MF enclosure &amp; caps</text>
+    <text x="14" y="122" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• V1 hardware BOM</text>
+    <text x="14" y="138" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Visual &amp; UX direction</text>
+  </g>
+
+  <!-- Phase 2: Next -->
+  <g transform="translate(252, 74)">
+    <circle cx="98" cy="18" r="9" fill="#18181B" stroke="#A1A1AA" stroke-width="2"/>
+    <rect x="0" y="42" width="196" height="118" rx="10" fill="#121216" stroke="#2E2E35" stroke-width="1.2"/>
+    <text x="14" y="64" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">02 // NEXT</text>
+    <text x="14" y="84" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">PCB &amp; Bring-Up</text>
+    <text x="14" y="106" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Schematic &amp; PCB layout</text>
+    <text x="14" y="122" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• ESP32-S3 Mini wiring</text>
+    <text x="14" y="138" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Physical fit &amp; test</text>
+  </g>
+
+  <!-- Phase 3: Planned -->
+  <g transform="translate(472, 74)">
+    <circle cx="98" cy="18" r="9" fill="#18181B" stroke="#52525B" stroke-width="2"/>
+    <rect x="0" y="42" width="196" height="118" rx="10" fill="#121216" stroke="#27272C" stroke-width="1.2"/>
+    <text x="14" y="64" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">03 // PLANNED</text>
+    <text x="14" y="84" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">V1 Firmware</text>
+    <text x="14" y="106" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Wired USB HID actions</text>
+    <text x="14" y="122" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• OLED sprite renderer</text>
+    <text x="14" y="138" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• WS2812B RGB presets</text>
+  </g>
+
+  <!-- Phase 4: Planned -->
+  <g transform="translate(692, 74)">
+    <circle cx="98" cy="18" r="9" fill="#18181B" stroke="#52525B" stroke-width="2"/>
+    <rect x="0" y="42" width="196" height="118" rx="10" fill="#121216" stroke="#27272C" stroke-width="1.2"/>
+    <text x="14" y="64" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">04 // PLANNED</text>
+    <text x="14" y="84" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">Web Configurator</text>
+    <text x="14" y="106" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Visual keymap editor</text>
+    <text x="14" y="122" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Multi-profile manager</text>
+    <text x="14" y="138" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">• Local file import/export</text>
+  </g>
+</svg>
+
